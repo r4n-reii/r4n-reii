@@ -1,6 +1,6 @@
 <p align=center> ⠀
       ㅤ<p align=center> <img src=https://komarev.com/ghpvc/?username=r4n-reii&style=flat-square&color=000000&label=songs>
-<p align=center> <img align="center" witdh="350" height="400" src="https://file.garden/asIXvjMlGHO-DdCH/poop0261220221605.png"/>
+<p align=center> <img align="center" witdh="350" height="350" src="https://file.garden/asIXvjMlGHO-DdCH/poop0261220221605.png"/>
 ㅤ
 ㅤ
   <p align= center> <a href="https://prns.cc/rjntx">prns.cc</a> ⠀(,; ⩌ ;,) ⠀<a href="https://frustration.atabook.org/">新book</a>
