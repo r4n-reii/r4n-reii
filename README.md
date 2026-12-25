@@ -5,7 +5,7 @@
   <table>
     <tr>
       <td rowspan="2" align="center" valign="middle">
-        <img src="https://file.garden/asIXvjMlGHO-DdCH/46c706430ddb47670128af2770d4080c-Photoroom.png" width="180" alt="Preview">
+        <img src="https://file.garden/asIXvjMlGHO-DdCH/myarch" width="180" alt="Preview">
       </td>
       <td align="left">
             <p align=center> ⠀
