@@ -13,7 +13,7 @@
         thank u to everynyan who signed <br>
               <a href="https://colormytree.me/2026/01JE3JB71NF0HKFD6MNNFC72BK"> my tree this year ♡</a> ⠀tnx for leaving <br>
               love on my 2026 & i wish u the best 2027! <br>
-              special kudos to <a href="https://colormytree.me/2026/01JE3JB71NF0HKFD6MNNFC72BK"> my friends </a> who made <br>
+              special kudos to <a href="https://github.com/r4n-reii?tab=following"> my friends </a> who made <br>
               me cry reading their messages...<br>
               (˶>⩊<˶) ⠀i love u all! merry xmas!<br>
               <p align=center> ⠀
