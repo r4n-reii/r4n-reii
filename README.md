@@ -31,7 +31,7 @@
 <summary>wall of shame</summary>
 <p align=center> ⠀
 <p align="center">
-  <img src="https://file.garden/asIXvjMlGHO-DdCH/ummmm" alt="kyun" height="200" />
+  <img src="https://file.garden/asIXvjMlGHO-DdCH/ummmm" alt="kyun" height="180" />
   &nbsp;&nbsp;
   <img src="https://file.garden/asIXvjMlGHO-DdCH/TJISGUY" alt="fat" height="150" />
   &nbsp;&nbsp;
