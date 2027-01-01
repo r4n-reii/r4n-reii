@@ -25,4 +25,20 @@
     </tr>
   </table>
 </div>
+
+<div align="center">
+<details>
+<summary>wall of shame</summary>
+<p align=center> ⠀
+<p align="center">
+  <img src="https://file.garden/asIXvjMlGHO-DdCH/ummmm" alt="kyun" height="180" />
+  &nbsp;&nbsp;
+  <img src="https://file.garden/asIXvjMlGHO-DdCH/TJISGUY" alt="fat" height="180" />
+  &nbsp;&nbsp;
+  <img src="https://file.garden/asIXvjMlGHO-DdCH/scaryyyy" alt="horrible" height="180" />
+</p>
+
+</details>
+</div>
+
 <p align=center> ⠀
