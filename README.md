@@ -31,11 +31,11 @@
 <summary>wall of shame</summary>
 <p align=center> ⠀
 <p align="center">
-  <img src="https://file.garden/asIXvjMlGHO-DdCH/ummmm" alt="kyun" height="180" />
+  <img src="https://file.garden/asIXvjMlGHO-DdCH/ummmm" alt="kyun" height="100" />
   &nbsp;&nbsp;
-  <img src="https://file.garden/asIXvjMlGHO-DdCH/TJISGUY" alt="fat" height="180" />
+  <img src="https://file.garden/asIXvjMlGHO-DdCH/TJISGUY" alt="fat" height="100" />
   &nbsp;&nbsp;
-  <img src="https://file.garden/asIXvjMlGHO-DdCH/scaryyyy" alt="horrible" height="180" />
+  <img src="https://file.garden/asIXvjMlGHO-DdCH/scaryyyy" alt="horrible" height="100" />
 </p>
 
 </details>
